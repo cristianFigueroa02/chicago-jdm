@@ -1,25 +1,32 @@
-// Quasar SCSS (& Sass) Variables
-// --------------------------------------------------
-// To customize the look and feel of this app, you can override
-// the Sass/SCSS variables found in Quasar's source Sass/SCSS files.
+// ========================================
+// BRAND COLORS
+// ========================================
 
-// Check documentation for full list of Quasar variables
+$primary: #d92d20;
+$secondary: #1f2937;
+$accent: #f04438;
 
-// Your own variables (that are declared here) and Quasar's own
-// ones will be available out of the box in your .vue/.scss/.sass files
+// ========================================
+// NEUTRAL COLORS
+// ========================================
 
-// It's highly recommended to change the default colors
-// to match your app's branding.
-// Tip: Use the "Theme Builder" on Quasar's documentation website.
+$dark: #111827;
+$dark-page: #0b1120;
 
-$primary   : #1976D2;
-$secondary : #26A69A;
-$accent    : #9C27B0;
+$positive: #16a34a;
+$negative: #dc2626;
+$info: #2563eb;
+$warning: #f59e0b;
 
-$dark      : #1D1D1D;
-$dark-page : #121212;
+// ========================================
+// CUSTOM BRAND VARIABLES
+// ========================================
 
-$positive  : #21BA45;
-$negative  : #C10015;
-$info      : #31CCEC;
-$warning   : #F2C037;
+$brand-black: #111827;
+$brand-dark: #1f2937;
+$brand-gray: #6b7280;
+$brand-light: #f3f4f6;
+$brand-white: #ffffff;
+
+$brand-red: #d92d20;
+$brand-red-hover: #b91c1c;
