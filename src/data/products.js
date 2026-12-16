@@ -1,26 +1,20 @@
-const imageFiles = import.meta.glob("../assets/images/products/*/*", {
-  eager: true,
-  query: "?url",
-  import: "default",
+const imageFiles = import.meta.globEager("../assets/images/products/*/*", {
+  as: "url",
 });
 
 function getMotorImages(folder) {
   return Object.entries(imageFiles)
     .filter(([path]) => {
       const folderName = path.split("/").at(-2);
-
       const extension = path.split(".").pop().toLowerCase();
-      const validExtensions = ["jpg", "jpeg", "png", "webp"];
 
-      return folderName === folder && validExtensions.includes(extension);
+      return (
+        folderName === folder &&
+        ["jpg", "jpeg", "png", "webp"].includes(extension)
+      );
     })
     .sort(([a], [b]) => a.localeCompare(b))
-    .map(([path, image]) => {
-      // Si Vite entrega una función, resolvemos la ruta del archivo.
-      return typeof image === "function"
-        ? new URL(path, import.meta.url).href
-        : image;
-    });
+    .map(([, image]) => image.default);
 }
 
 // Catálogo de motores.
