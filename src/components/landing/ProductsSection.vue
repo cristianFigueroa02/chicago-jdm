@@ -77,7 +77,13 @@
           ¿Buscas un producto específico?
         </span>
 
-        <a href="#contacto">Hablemos de lo que necesitas</a>
+        <a
+          href="https://wa.me/17282260256"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-whatsapp"
+          >Hablemos de lo que necesitas</a
+        >
       </div>
     </div>
 

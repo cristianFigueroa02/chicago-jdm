@@ -27,7 +27,12 @@
             <q-icon name="arrow_forward" size="19px" />
           </a>
 
-          <a href="#contacto" class="hero__button hero__button--secondary">
+          <a
+            href="https://wa.me/17282260256"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hero__button hero__button--secondary"
+          >
             Contáctanos
           </a>
         </div>

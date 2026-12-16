@@ -96,6 +96,7 @@ const navigation = [
   { label: "Inicio", id: "inicio" },
   { label: "Nosotros", id: "nosotros" },
   { label: "Productos", path: "/productos" },
+  { label: "Reseñas", id: "resenas" },
   { label: "Rastrear pedido", id: "rastreo" },
   { label: "Contacto", id: "contacto" },
 ];

@@ -47,14 +47,19 @@
         <a href="/#productos" @click.prevent="handleNavigation('productos')">
           Productos
         </a>
+        <a href="/#resenas" @click.prevent="handleNavigation('resenas')">
+          Reseñas
+        </a>
 
         <a href="/#rastreo" @click.prevent="handleNavigation('rastreo')">
           Rastrear pedido
         </a>
-
         <a href="/#contacto" @click.prevent="handleNavigation('contacto')">
           Contacto
         </a>
+        <div>
+          <p>Numero telefonico: 847-200-7799</p>
+        </div>
       </div>
 
       <!-- Horarios -->
@@ -103,7 +108,7 @@
     <!-- Parte inferior -->
     <div class="footer-bottom">
       <div class="container footer-bottom-content">
-        <p>© {{ currentYear }} CHICAGO JDM. Todos los derechos reservados.</p>
+        <p>© 2020 CHICAGO JDM. Todos los derechos reservados.</p>
 
         <span>Potencia, calidad y confianza.</span>
       </div>

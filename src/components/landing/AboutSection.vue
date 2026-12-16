@@ -79,7 +79,12 @@
             </div>
           </div>
 
-          <a href="#contacto" class="about__button">
+          <a
+            href="https://wa.me/17282260256"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="about__button"
+          >
             Conoce nuestros servicios
             <q-icon name="arrow_forward" size="18px" />
           </a>

@@ -4,6 +4,7 @@
     <AboutSection />
     <ProductsSection />
     <BenefitsSection />
+    <ReviewsSection />
     <TrackingSection />
 
     <AppFooter />
@@ -15,6 +16,7 @@ import HeroSection from "components/landing/HeroSection.vue";
 import AboutSection from "components/landing/AboutSection.vue";
 import ProductsSection from "components/landing/ProductsSection.vue";
 import BenefitsSection from "components/landing/BenefitsSection.vue";
+import ReviewsSection from "components/landing/ReviewsSection.vue";
 import TrackingSection from "components/landing/TrackingSection.vue";
 import AppFooter from "components/layout/AppFooter.vue";
 
